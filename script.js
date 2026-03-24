@@ -55,4 +55,13 @@ subtractBtn.addEventListener("click", ()=>{
   const result = sub(a, b);
   calcResult.textContent = `Result: ${result}`;
   calcOp.textContent = "-";
+});
+
+const multiply = (a, b) => a * b;
+multiplyBtn.addEventListener("click", ()=>{
+  const a = parseFloat(num1.value) || 0;
+  const b = parseFloat(num2.value) || 0;
+  const result = multiply(a, b);
+  calcResult.textContent = `Result: ${result}`;
+  calcOp.textContent = "-";
 })
